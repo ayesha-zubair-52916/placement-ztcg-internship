@@ -1,0 +1,9 @@
+.git
+.github
+.githooks
+node_modules
+nginx/certs
+logs
+*.key
+.env
+.env.*
