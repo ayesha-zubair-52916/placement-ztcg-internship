@@ -38,3 +38,6 @@ Thumbs.db
 
 # Logs and generated output
 *.log
+
+# Local HTTPS certificates - never commit
+nginx/certs/
