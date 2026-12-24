@@ -1,0 +1,21 @@
+{
+  "name": "placement-ztcg-internship",
+  "version": "1.0.0",
+  "description": "This project demonstrates basic DevSecOps security practices, including secret detection, secure repository configuration, security reporting, and synthetic SIEM log generation.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayesha-zubair-52916/placement-ztcg-internship.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ayesha-zubair-52916/placement-ztcg-internship/issues"
+  },
+  "homepage": "https://github.com/ayesha-zubair-52916/placement-ztcg-internship#readme"
+}
