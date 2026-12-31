@@ -41,3 +41,7 @@ Thumbs.db
 
 # Local HTTPS certificates - never commit
 nginx/certs/
+
+# Security audit data
+logs/audit.jsonl
+logs/audit.checkpoint.json
